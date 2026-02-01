@@ -1,0 +1,111 @@
+.separator {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.twitter {
+  text-align: center;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  padding: 16px;
+  max-width: 200px;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.twitter:hover {
+  transform: translateY(10px);
+  transition: all 1s ease;
+}
+
+.instagram {
+  text-align: center;
+  border: none;
+  border-radius: 4px;
+  padding: 16px;
+  max-width: 200px;
+  background-color: #e1306c;
+  color: #ffffff;
+}
+
+.instagram:hover {
+  transform: translateY(10px);
+  transition: all 1s ease;
+}
+
+.youtube {
+  text-align: center;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  padding: 16px;
+  max-width: 200px;
+  background-color: #f9f9f9;
+
+  font-family: "Roboto", sans-serif;
+}
+
+.youtube:hover {
+  transform: translateY(10px);
+  transition: all 1s ease;
+}
+
+.twitter-logo {
+  width: 50px;
+  height: 50px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.insta-logo {
+  width: 50px;
+  height: 50px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.youtube-logo {
+  text-align: center;
+  width: 75px;
+  height: 50px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.twitter-btn {
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 25px;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 50px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.insta-btn {
+  color: #e1306c;
+  line-height: 25px;
+
+  border: none;
+  border-radius: 20px;
+  padding: 8px 50px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.youtube-btn {
+  display: inline-block;
+  line-height: 25px;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 50px;
+  font-weight: bold;
+  background-color: #000000;
+  color: #ffffff;
+  margin-top: 50px;
+  cursor: pointer;
+}
